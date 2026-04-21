@@ -25,25 +25,6 @@ Automatically creates Anki flashcards for medical English vocabulary.
    python anki_medical.py
    ```
 
-## Quick Start
-
-1. Install Anki desktop + AnkiConnect add-on (code: 2055492159)
-2. Clone and install:
-   ```bash
-   git clone https://github.com/xodn348/anki-medical.git
-   cd anki-medical
-   pip install -r requirements.txt
-   ```
-3. Set up API keys:
-   ```bash
-   cp .env.example .env
-   # Edit .env — add Papago and/or DeepL keys
-   ```
-4. Run:
-   ```bash
-   python anki_medical.py
-   ```
-
 ## Prerequisites
 
 - Python 3.8+
